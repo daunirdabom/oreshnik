@@ -1,0 +1,10 @@
+h2{
+    color:powderblue
+}
+body{
+                                                                 background: -webkit-linear-gradient(90deg, #ff00a2,#33ff36,#ff00d0);/* Chrome 10-25, Safari 5.1-6 */                          background: linear-gradient(90deg, #ff00a2,#33ff36,#ff00d0);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             
+}
+h1{
+    text-align:center;
+    color:aqua;
+}
